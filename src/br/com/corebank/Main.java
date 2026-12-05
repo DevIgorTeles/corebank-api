@@ -16,12 +16,15 @@ public class Main {
         int numeroDaConta = sc.nextInt();
         IO.println("Informe o saldo: ");
         long saldoDaConta = sc.nextLong();
+        IO.println("Informe o valor do depósito R$: ");
+        long deposito = sc.nextInt();
+        long saldoAposDeposito = saldoDaConta + deposito;
 
         IO.println("================================\n" +
                 "         DADOS DA CONTA\n" +
                 "================================");
 
-        System.out.printf("Titular: %s\nConta: %04d\nSaldo: R$ %d\n", nomeTitular.toUpperCase(),numeroDaConta,saldoDaConta);
+        System.out.printf("Titular: %s\nConta: %04d\nSaldo anterior: R$ %d\nValor depositado: R$ %d\nSaldo atualizado: R$ %d\n", nomeTitular.toUpperCase(),numeroDaConta,saldoDaConta,deposito,saldoAposDeposito);
 
 
 sc.close();
