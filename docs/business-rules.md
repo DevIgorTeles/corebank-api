@@ -57,13 +57,13 @@ durante o desenvolvimento do sistema bancário.
 - RN028: Operações financeiras deverão ser simuladas.
 - RN029: Nenhuma operação envolverá dinheiro real.
 
-## 9. Representação monetária
+## 9. Atualizar a representação monetária
 
-- Inicialmente, os valores serão representados em centavos
-  utilizando o tipo long.
-- Posteriormente, será utilizado BigDecimal.
-- Valores monetários não deverão utilizar float ou double
-  na versão definitiva do sistema.
+Inicialmente, os valores monetários são representados
+em reais inteiros, utilizando o tipo long.
+
+Posteriormente, será utilizado BigDecimal para suportar
+valores fracionários e garantir precisão monetária.
 
 ## 10. Implementação incremental
 

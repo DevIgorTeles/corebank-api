@@ -151,10 +151,11 @@ Após a conclusão do curso
 
 ## Status atual
 
-- Versão: Pre-alpha
+- Versão: v0.1.0 (aguardando publicação)
 - Fase: Fundamentos de Java
-- Seção de estudo: 04 - Estrutura sequencial
-- Próxima versão: v0.1.0
+- Seção concluída: 04 - Estrutura sequencial
+- Próxima seção: 05 - Estrutura condicional
+- Próxima versão: v0.2.0
 
 ## Considerações
 

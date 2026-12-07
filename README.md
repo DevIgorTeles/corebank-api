@@ -36,6 +36,12 @@ permitindo acompanhar a evolução técnica do sistema.
 - [x] Estrutura inicial do projeto.
 - [x] Configuração do versionamento.
 - [x] Ponto de entrada da aplicação.
+- [x] Leitura dos dados do titular.
+- [x] Leitura do número da conta.
+- [x] Leitura do saldo inicial.
+- [x] Formatação dos dados bancários.
+- [x] Depósito bancário.
+- [x] Cálculo do saldo atualizado.
 
 ### Planejadas
 
