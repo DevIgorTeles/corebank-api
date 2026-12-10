@@ -47,40 +47,37 @@ public class Main {
         if (saldo >= 0) {
 
             System.out.println("\n[SUCESSO] Saldo salvo com sucesso!");
+            int opcaoMenu;
 
-            System.out.println("\n========================================");
-            System.out.printf("Titular: %s%n", nomeTitular.toUpperCase());
-            System.out.printf("Conta:   %s%n", numeroDaConta);
-            System.out.println("========================================");
+            do {
+                System.out.println("\n========================================");
+                System.out.printf("Titular: %s%n", nomeTitular.toUpperCase());
+                System.out.printf("Conta:   %s%n", numeroDaConta);
+                System.out.println("========================================");
 
-            System.out.println("\n+--------------------------------------+");
-            System.out.println("|            MENU BANCÁRIO             |");
-            System.out.println("+--------------------------------------+");
-            System.out.println("| [1] Consultar saldo                  |");
-            System.out.println("| [2] Realizar depósito                |");
-            System.out.println("| [3] Realizar saque                   |");
-            System.out.println("| [0] Sair                             |");
-            System.out.println("+--------------------------------------+");
+                System.out.println("\n+--------------------------------------+");
+                System.out.println("|            MENU BANCÁRIO             |");
+                System.out.println("+--------------------------------------+");
+                System.out.println("| [1] Consultar saldo                  |");
+                System.out.println("| [2] Realizar depósito                |");
+                System.out.println("| [3] Realizar saque                   |");
+                System.out.println("| [0] Sair                             |");
+                System.out.println("+--------------------------------------+");
 
-            System.out.println("\nDigite sua opção: ");
+                System.out.println("\nDigite sua opção: ");
 
-            if (!sc.hasNextInt()) {
-                System.out.println("\n[ERRO] Informe uma opção numérica válida!");
-                sc.close();
-                return;
-            }
-
-            int opcaoMenu = sc.nextInt();
-
-            switch (opcaoMenu) {
-
-                case 1:
+                if (!sc.hasNextInt()) {
+                    System.out.println("\n[ERRO] Informe uma opção numérica válida!");
+                    sc.close();
+                    return;
+                }
+                opcaoMenu = sc.nextInt();
+                if (opcaoMenu == 1){
                     System.out.println("\n========== CONSULTA DE SALDO ==========");
                     System.out.printf("Saldo disponível: R$ %d%n", saldo);
                     System.out.println("========================================");
-                    break;
 
-                case 2:
+                } else if (opcaoMenu ==2) {
                     System.out.println("\n========== DEPÓSITO BANCÁRIO ===========");
                     System.out.println("Informe o valor do depósito R$: ");
 
@@ -110,9 +107,7 @@ public class Main {
 
                         System.out.println("========================================");
                     }
-                    break;
-
-                case 3:
+                } else if (opcaoMenu == 3) {
                     System.out.println("\n============ SAQUE BANCÁRIO ============");
                     System.out.println("Informe o valor do saque R$: ");
 
@@ -144,23 +139,18 @@ public class Main {
 
                         System.out.println("========================================");
                     }
-                    break;
-
-                case 0:
-                    System.out.println("\n========================================");
-                    System.out.println("       Obrigado por utilizar o          ");
-                    System.out.println("               COREBANK!                ");
-                    System.out.println("========================================");
-                    break;
-
-                default:
+                }else if (opcaoMenu !=0) {
                     System.out.println("\n[ERRO] Selecione uma opção entre 0 e 3!");
-            }
-
+                }
+            } while (opcaoMenu != 0);
+            System.out.println("\n========================================");
+            System.out.println("       Obrigado por utilizar o          ");
+            System.out.println("               COREBANK!                ");
+            System.out.println("========================================");
+            sc. close();
         } else {
             System.out.println("\n[ERRO] O saldo inicial não pode ser negativo!");
         }
-
         sc.close();
     }
 }
